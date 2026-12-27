@@ -1,0 +1,208 @@
+{
+  "trilhas": [
+    {
+      "id": "java",
+      "nome": "Java",
+      "apelidos": [],
+      "descricao": "Da primeira classe até APIs REST com Spring Boot.",
+      "niveis": {
+        "iniciante": {
+          "cargaHoraria": 40,
+          "modulos": [
+            { "nome": "Primeiros passos", "topicos": ["Instalar o JDK", "Estrutura de um programa Java", "Variáveis e tipos de dados"] },
+            { "nome": "Controle de fluxo", "topicos": ["if / else", "switch", "for e while"] },
+            { "nome": "Orientação a objetos básica", "topicos": ["Classes e objetos", "Métodos", "Construtores"] }
+          ],
+          "desafios": [
+            {
+              "titulo": "Classificador de notas",
+              "enunciado": "Receba uma nota de 0 a 10 e mostre Aprovado (7 ou mais), Recuperação (de 5 a 6,9) ou Reprovado (menos de 5).",
+              "dica": "Use if / else if / else e comece pela maior faixa."
+            },
+            {
+              "titulo": "Números pares",
+              "enunciado": "Mostre na tela todos os números pares de 1 a 50, um por linha.",
+              "dica": "Use um laço for e o operador % (resto da divisão) para testar se o número é par."
+            }
+          ]
+        },
+        "intermediario": {
+          "cargaHoraria": 60,
+          "modulos": [
+            { "nome": "Coleções", "topicos": ["List e ArrayList", "Map e HashMap", "Set"] },
+            { "nome": "Tratamento de exceções", "topicos": ["try / catch / finally", "Exceções personalizadas"] },
+            { "nome": "Streams e lambdas", "topicos": ["Expressões lambda", "filter, map e collect"] }
+          ],
+          "desafios": [
+            {
+              "titulo": "Agenda de contatos",
+              "enunciado": "Crie uma agenda que guarda nome e telefone em um Map, permite buscar um contato pelo nome e avisa quando ele não existe.",
+              "dica": "Use HashMap<String, String> e o método containsKey."
+            },
+            {
+              "titulo": "Lista de tarefas segura",
+              "enunciado": "Crie uma lista de tarefas que lança uma exceção personalizada ao tentar adicionar uma tarefa com título vazio.",
+              "dica": "Crie uma classe que estende RuntimeException e use throw dentro do método adicionar."
+            }
+          ]
+        },
+        "avancado": {
+          "cargaHoraria": 80,
+          "modulos": [
+            { "nome": "Spring Boot e APIs REST", "topicos": ["Controllers", "Serviços", "Códigos de status HTTP"] },
+            { "nome": "JPA e Hibernate", "topicos": ["Entidades", "Repositórios", "Relacionamentos"] },
+            { "nome": "Testes com JUnit", "topicos": ["Testes unitários", "Mocks", "Cobertura de testes"] }
+          ],
+          "desafios": [
+            {
+              "titulo": "API de livros",
+              "enunciado": "Crie uma API REST com Spring Boot para cadastrar, listar, buscar e remover livros.",
+              "dica": "Comece pelo GET /livros e só depois implemente o POST."
+            },
+            {
+              "titulo": "Repositório com JPA",
+              "enunciado": "Mapeie uma entidade Aluno com JPA e crie uma busca de alunos por nome usando um repositório Spring Data.",
+              "dica": "Estenda JpaRepository e crie o método findByNomeContainingIgnoreCase."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "javascript",
+      "nome": "JavaScript",
+      "apelidos": ["js"],
+      "descricao": "Dos fundamentos da linguagem até Node.js e testes automatizados.",
+      "niveis": {
+        "iniciante": {
+          "cargaHoraria": 35,
+          "modulos": [
+            { "nome": "Fundamentos", "topicos": ["Variáveis (let e const)", "Tipos de dados", "Operadores"] },
+            { "nome": "Funções", "topicos": ["Declaração de funções", "Escopo", "Arrow functions"] },
+            { "nome": "Arrays e objetos", "topicos": ["Métodos de array", "Objetos literais", "Laços de repetição"] }
+          ],
+          "desafios": [
+            {
+              "titulo": "Soma de uma lista",
+              "enunciado": "Crie uma função que receba um array de números e devolva a soma de todos eles.",
+              "dica": "Pode usar um for ou o método reduce."
+            },
+            {
+              "titulo": "FizzBuzz",
+              "enunciado": "De 1 a 30, mostre Fizz para múltiplos de 3, Buzz para múltiplos de 5, FizzBuzz para múltiplos dos dois e o próprio número nos outros casos.",
+              "dica": "Teste primeiro o caso de múltiplo de 3 e de 5 ao mesmo tempo."
+            }
+          ]
+        },
+        "intermediario": {
+          "cargaHoraria": 55,
+          "modulos": [
+            { "nome": "Código assíncrono", "topicos": ["Promises", "async / await", "Tratamento de erros"] },
+            { "nome": "Módulos", "topicos": ["import e export", "Organização de arquivos"] },
+            { "nome": "Consumo de APIs", "topicos": ["fetch", "JSON", "Status HTTP"] }
+          ],
+          "desafios": [
+            {
+              "titulo": "Consulta de CEP",
+              "enunciado": "Crie uma função assíncrona que receba um CEP, consulte uma API pública de CEP e mostre a cidade e o estado.",
+              "dica": "Use fetch com await e confira se a resposta veio com erro antes de ler os dados."
+            },
+            {
+              "titulo": "Contador de palavras",
+              "enunciado": "Crie um módulo que exporte uma função contarPalavras(texto) devolvendo um objeto com a quantidade de vezes que cada palavra aparece.",
+              "dica": "Use split para separar as palavras e um objeto como contador."
+            }
+          ]
+        },
+        "avancado": {
+          "cargaHoraria": 75,
+          "modulos": [
+            { "nome": "Node.js", "topicos": ["npm e package.json", "Módulos nativos", "Criação de uma CLI"] },
+            { "nome": "Testes automatizados", "topicos": ["node:test", "Asserções", "Testes de funções puras"] },
+            { "nome": "Organização de projetos", "topicos": ["Separação de responsabilidades", "Variáveis de ambiente"] }
+          ],
+          "desafios": [
+            {
+              "titulo": "CLI de tarefas",
+              "enunciado": "Crie uma ferramenta de linha de comando que adiciona, lista e remove tarefas guardadas em um arquivo JSON.",
+              "dica": "Leia os argumentos com process.argv e use fs para ler e gravar o arquivo."
+            },
+            {
+              "titulo": "Testando uma calculadora",
+              "enunciado": "Escreva testes automatizados com node:test para uma calculadora com soma, subtração, multiplicação e divisão, incluindo a divisão por zero.",
+              "dica": "Use assert.throws para conferir que a divisão por zero gera erro."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "python",
+      "nome": "Python",
+      "apelidos": ["py"],
+      "descricao": "Da sintaxe básica até APIs e testes automatizados.",
+      "niveis": {
+        "iniciante": {
+          "cargaHoraria": 30,
+          "modulos": [
+            { "nome": "Sintaxe básica", "topicos": ["Variáveis", "Entrada e saída", "Operadores"] },
+            { "nome": "Estruturas de dados", "topicos": ["Listas", "Dicionários", "Tuplas"] },
+            { "nome": "Funções e módulos", "topicos": ["def e return", "Parâmetros", "import"] }
+          ],
+          "desafios": [
+            {
+              "titulo": "Conversor de temperatura",
+              "enunciado": "Peça uma temperatura em Celsius e mostre o valor em Fahrenheit (F = C x 1,8 + 32).",
+              "dica": "Converta a entrada com float() antes de fazer a conta."
+            },
+            {
+              "titulo": "Maior número da lista",
+              "enunciado": "Crie uma função que receba uma lista de números e devolva o maior, sem usar a função max.",
+              "dica": "Guarde o primeiro valor em uma variável e compare com os outros dentro de um for."
+            }
+          ]
+        },
+        "intermediario": {
+          "cargaHoraria": 50,
+          "modulos": [
+            { "nome": "Arquivos e JSON", "topicos": ["Ler e gravar arquivos", "Módulo json"] },
+            { "nome": "Orientação a objetos", "topicos": ["Classes", "Atributos e métodos", "Herança"] },
+            { "nome": "Ambientes virtuais", "topicos": ["venv", "pip", "requirements.txt"] }
+          ],
+          "desafios": [
+            {
+              "titulo": "Cadastro em arquivo",
+              "enunciado": "Crie um programa que cadastra alunos (nome e idade) e salva a lista em um arquivo JSON.",
+              "dica": "Use json.dump para gravar e json.load para ler de volta."
+            },
+            {
+              "titulo": "Classe Conta Bancária",
+              "enunciado": "Crie uma classe ContaBancaria com os métodos depositar e sacar, impedindo o saque maior que o saldo.",
+              "dica": "No método sacar, teste o saldo antes de subtrair e levante uma ValueError se não houver saldo."
+            }
+          ]
+        },
+        "avancado": {
+          "cargaHoraria": 70,
+          "modulos": [
+            { "nome": "APIs com FastAPI", "topicos": ["Rotas", "Validação com Pydantic", "Documentação automática"] },
+            { "nome": "Testes com pytest", "topicos": ["Funções de teste", "Fixtures", "Parametrização"] },
+            { "nome": "Banco de dados", "topicos": ["SQLAlchemy", "Modelos", "Consultas"] }
+          ],
+          "desafios": [
+            {
+              "titulo": "API de filmes",
+              "enunciado": "Crie uma API com FastAPI para cadastrar e listar filmes, validando título e ano.",
+              "dica": "Crie uma classe Filme que herda de BaseModel (Pydantic) para validar os dados."
+            },
+            {
+              "titulo": "Testes parametrizados",
+              "enunciado": "Escreva testes com pytest.mark.parametrize para uma função que classifica o IMC em categorias.",
+              "dica": "Liste os pares (valor, resultado esperado) dentro do parametrize."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
